@@ -15,7 +15,7 @@ authors = [
 dependencies = [
     "PyMuPDF==1.23.7",
     "Pillow==13.0.0",
-    "reportlab==5.1.0",
+    "reportlab==5.1.2",
 ]
 
 [project.optional-dependencies]
@@ -23,7 +23,7 @@ dev = ["pytest==9.2.0"]
 # Experimental image tool (tools/pnp_double_with_profile_img.py).
 # Mirror: requirements-img.txt — keep pins in sync.
 img = [
-    "opencv-python-headless==5.0.0.93",
+    "opencv-python-headless==5.1.0.95",
     "numpy==2.4.6",
     "fpdf2==2.9.0",
 ]
